@@ -12,7 +12,7 @@ import com.jeff.board.repository.BoardDao;
 @Service("boardService")
 public class BoardService {
 	private final BoardDao boardDao;
-	
+	//123
 	Logger logger = LoggerFactory.getLogger("com.jeff.board.service.BoardService");
 	
 
