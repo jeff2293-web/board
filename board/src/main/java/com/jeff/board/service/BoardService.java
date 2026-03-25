@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 
 import com.jeff.board.model.NoticeBoardVO;
 import com.jeff.board.repository.BoardDao;
-//병합132
+//병합1322
 @Service("boardService")
 public class BoardService {
 	private final BoardDao boardDao;
